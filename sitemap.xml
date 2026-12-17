@@ -2,34 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/</loc>
-         <lastmod>2026-10-29</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr1/report/</loc>
-         <lastmod>2026-10-29</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr1/source/</loc>
-         <lastmod>2026-10-29</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr1/testing/</loc>
-         <lastmod>2026-10-29</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr2/interfaces/</loc>
-         <lastmod>2026-10-29</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr2/practice/</loc>
-         <lastmod>2026-10-29</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr2/report/</loc>
-         <lastmod>2026-10-29</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr2/testing/</loc>
-         <lastmod>2026-10-29</lastmod>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
+         <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr3/practices/</loc>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
+         <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr3/report/</loc>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
+         <loc>https://kirillja.github.io/ITMO_ICT_WebDevelopment_2026-2027/lr3/schema-proposal/</loc>
+         <lastmod>2026-12-17</lastmod>
     </url>
 </urlset>
